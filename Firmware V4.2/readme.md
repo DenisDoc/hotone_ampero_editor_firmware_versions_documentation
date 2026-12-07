@@ -1,16 +1,30 @@
+------------- Ampero Editor Version 1.4.2 -> Firmware V4.2 -------------
 
-Ampero Firmware Release Note
+Notes:
 
+- Pink & 2020 Limited Edition units use Firmware V4.2A instead (same Editor V1.4.2).
+- After this update the original CTRL data is moved to CTRL 1, so check your CTRL assignments.
+
+Download Ampero Firmware V4.2 ->
 https://res.hotoneaudio.com/prod/support/Ampero%20Firmware%20V4.2.1730094868412.zip
+
+Download Ampero Editor V1.4.2 For Windows ->
+https://res.hotoneaudio.com/prod/support/Ampero%20Editor%20Setup%20V1.4.2%20for%20Windows.1729065960312.zip
+
+Download Ampero Editor V1.4.2 For Mac ->
+https://res.hotoneaudio.com/prod/support/Ampero%20Editor%20Setup%20V1.4.2%20for%20Mac.1729066054796.zip
+
+
+------------- Release notes --- Ampero Firmware Version 4.2: -------------
 
 Version 4.2
 Released 9/30/2024
 
-This V4.2 firmware update brings you new effects, more powerful features, optimized system performance and bug fixes. We recommend all users to execute this update for the best possible user experience.
+This V4.2 firmware update brings you new effects, more powerful features, optimized system performance and bug fixes. We recommend all users to execute this update for the best possible user experience.
 
 IMPORTANT – RE-CALIBRATE BOTH BUILT-IN/EXTERNAL EXPRESSION PEDALS AFTER UPDATE (CTRL/EXP > EXP 1/2 Settings  > Calibrate). 
 After this update, the original CTRL data will be moved to the CTRL 1 position, so please reset it as needed.
-Use V4.2 firmware with Ampero Editor V1.4.2 ONLY. 
+Use V4.2 firmware with Ampero Editor V1.4.2 ONLY. 
 
 New Features 
 
@@ -33,11 +47,7 @@ Improvements, Changes & Bug Fixes
 
 
 
------------------------------
-
-Ampero Editor Release Note
-
-https://res.hotoneaudio.com/prod/support/Ampero%20Editor%20Setup%20V1.4.2%20for%20Mac.1729066054796.zip
+------------- Release notes --- Ampero Editor Version 1.4.2: -------------
 
 Version 1.4.2
 Released 9/30/2024
@@ -48,4 +58,3 @@ New Features
 1.	Ampero firmware V4.2 (Normal and Silver Edition) support added
 2.	Ampero firmware V4.2A (Pink Limited Edition) support added
 3.	Ampero One firmware V2.1 support added
-

@@ -1,14 +1,20 @@
 # hotone_ampero_firmware_editor_versions_documentation
-Hotone ampero firmware and editor download url, V3.7 to V4.1. 
+Hotone ampero firmware and editor download url, V3.7 to V5.2. 
+
+Latest (checked 2026-12-03 on https://www.hotone.com/support/2): Firmware V5.2 + Ampero Editor V1.5.0, then Ampero Editor V1.6.0
 
 Notes: 
-- Each Firmware has a matched supported Editor version with means you can't jump direcly from 3.7 to 4.1 and have to take step by step. After each firmware update download the matching editor version.
+- Each Firmware has a matched supported Editor version with means you can't jump direcly from 3.7 to 5.2 and have to take step by step. Before each firmware update, export your patches with your current editor, then install the matching editor version and use it to update the firmware (official Hotone Firmware Update Guide order).
 
 - Each folder contains the firware.bin file and a readme.md that contains Editor download links and the firmware Release notes, other notes and information.
 
-- Firmware: V3.7A -> V3.8 -> V3.8SP1 -> V4.0 -> V4.1
+- Firmware: V3.7A -> V3.8 -> V3.8SP1 -> V4.0 -> V4.1 -> V4.2 -> V5.2
   
-- Editor:  V1.2.8 -> V1.3.0 -> V1.3.1 -> V1.3.2 -> V1.4.0
+- Editor:  V1.2.8 -> V1.3.0 -> V1.3.1 -> V1.3.2 -> V1.4.0 -> V1.4.2 -> V1.5.0 -> V1.6.0 (export patches with V1.4.2, install V1.5.0 and update to Firmware V5.2 with it, then install V1.6.0)
+
+- Pink & 2020 Limited Edition units use the "A" firmware (V4.1A, V4.2A, V5.2A), with the same Editor versions.
+
+- Firmware downloads are on https://www.hotone.com/support/2 (Firmware), Editor downloads on https://www.hotone.com/support/3 (Software).
 
 IMPORTANT:
 
@@ -19,6 +25,10 @@ IMPORTANT:
 
 
 Update firmware:
+
+Official Hotone Firmware Update Guide: https://res.hotoneaudio.com/prod/support/Ampero_V3.x%20Firmware%20Update%20Guide_EN_V05_200623.1629087816272.pdf
+
+- Export patches with the old editor -> install the new editor -> hold the "3" + "CTRL" footswitches + MENU/VALUE knob while powering Ampero on (firmware update mode) -> connect USB -> in the new editor click "Update" and choose the .bin -> at 100% ("No Device connected") restart Ampero -> re-calibrate EXP -> import patches.
 
 Step 1: 
 
